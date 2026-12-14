@@ -46,6 +46,7 @@
   - [General Training](#general-training)
   - [Fuzzing](#fuzzing-1)
   - [Embedded / IoT](#embedded--iot)
+  - [Wireless Security 無線通訊安全](#wireless-security-無線通訊安全)
   - [Penetration Test / Red Team](#penetration-test--red-team)
   - [Car/Automotive Hacking 汽車安全](#carautomotive-hacking-汽車安全)
   - [ICS Security 工控安全](#ics-security-工控安全)
@@ -343,6 +344,10 @@
 - [stacksmashing's YouTube](https://www.youtube.com/@stacksmashing/videos)
 - [Embedded Security CTF](https://microcorruption.com)
 - [MITRE Embedded CTF](https://ectf.mitre.org/)
+
+### Wireless Security 無線通訊安全
+
+- [Great Scott Gadgets: Software Defined Radio](https://greatscottgadgets.com/sdr/)
 
 ### Penetration Test / Red Team
 
