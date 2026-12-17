@@ -349,7 +349,7 @@
 
 ### Wireless Security 無線通訊安全
 
-- [Great Scott Gadgets: Software Defined Radio](https://greatscottgadgets.com/sdr/)
+- [Great Scott Gadgets: Software Defined Radio with HackRF](https://greatscottgadgets.com/sdr/)
 
 ### Penetration Test / Red Team
 
